@@ -1,6 +1,12 @@
-# Le Monde Ceramique Monorepo
+# Le Monde Ceramique
 
-Single npm-managed monorepo for the e-commerce storefront, admin dashboard, and shared backend.
+E-commerce website for a ceramics store: customer storefront, admin dashboard and shared Node.js API in a single repository.
+
+## Highlights
+
+- Storefront with search, filters, favorites, cart and checkout flow
+- Admin dashboard for products, homepage content, orders, messages and purchases
+- One shared API used by the storefront and the dashboard
 
 ## Structure
 
@@ -47,12 +53,7 @@ Shared API: http://localhost:4000/api
 The website reads products, homepage content, checkout orders, contact messages, and
 newsletter submissions from the admin dashboard backend through `/api`.
 
-Default admin login:
-
-```text
-Email: admin@client.com
-Password: Admin@12345
-```
+Set your own admin credentials before any deployment.
 
 Build the storefront:
 
@@ -111,3 +112,7 @@ Mobile screenshot viewport: `390x844`.
 Checkout is a frontend demo. Do not enter real payment details.
 
 Images are loaded from Unsplash URLs used by the existing project assets.
+
+## Author
+
+[Yassine Mansour](https://github.com/YassineM123), full-stack and mobile developer.
